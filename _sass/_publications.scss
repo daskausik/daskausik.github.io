@@ -11,11 +11,14 @@
 }
 
 .pub-card__image {
-  flex: 0 0 220px;
+  flex: 0 0 160px;
+  text-align: center;
 
   img {
-    width: 100%;
+    width: auto;
     height: auto;
+    max-width: 100%;
+    max-height: 130px;
     border-radius: 4px;
     border: 1px solid $border-color;
   }
@@ -45,7 +48,7 @@
 
 @include breakpoint(max-width $medium) {
   .pub-card { flex-direction: column; }
-  .pub-card__image { flex-basis: auto; width: 100%; max-width: 420px; }
+  .pub-card__image { flex-basis: auto; text-align: left; img { max-width: 260px; max-height: 180px; } }
 }
 
 .pub-card__abstract p {
